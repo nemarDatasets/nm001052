@@ -1,0 +1,11 @@
+{
+  "TaskName": "control",
+  "SamplingFrequency": 50.0,
+  "NIRSChannelCount": 48,
+  "NIRSSourceOptodeCount": 10,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 361.0,
+  "RecordingType": "continuous",
+  "Manufacturer": "Artinis Medical Systems",
+  "ManufacturersModelName": "Brite 24"
+}
