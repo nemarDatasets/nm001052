@@ -1,11 +1,39 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS data: FNIRS BIDS Dataset",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from six older adults performing the Word-Color Stroop Test at baseline and after rest control, Tai Chi, and brisk walking interventions. The dataset contains 24 continuous recordings of oxygenated and deoxygenated hemoglobin signals across 24 channels, converted to BIDS-NIRS SNIRF format from the original Mendeley Data release.",
+  "methods_description": "Recordings were acquired with an Artinis Medical Systems Brite 24 (10 sources, 8 detectors, 24 channels) at 50 Hz during roughly 6-minute Word-Color Stroop Test sessions. Original Excel hemoglobin concentration files were converted to SNIRF without filtering, resampling, or rescaling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Liping Qi": {
       "orcid": "0000-0002-3109-2353"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Tai Chi"
+    },
+    {
+      "term": "brisk walking"
+    },
+    {
+      "term": "Stroop test"
+    },
+    {
+      "term": "cognitive function"
+    },
+    {
+      "term": "older adults"
+    },
+    {
+      "term": "prefrontal cortex"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/wrmdw82nzr.1",
@@ -28,14 +56,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "fNIRS data: FNIRS BIDS Dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "166 MB (25 files)"
   ],
@@ -45,29 +70,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during a Word-Color Stroop Test before and after a rest control, Tai Chi, and brisk walking. It includes 6 subjects across 4 conditions (baseline, control, taichi, briskwalking), giving 24 recordings of continuous 24-channel oxygenated (HbO2) and deoxygenated (HHb) hemoglobin signals. The data support research on how acute exercise affects prefrontal cognitive function in older adults.",
-  "methods_description": "Recordings were made with an Artinis Brite 24 system (10 sources, 8 detectors, 24 channels) during a 6-minute Word-Color Stroop Test with 12 s trial periodicity. Sampling frequency is set to 50 Hz, based on the recording duration and on the trial and cardiac peaks verified in the data. Signals are in mM*mm.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Stroop test"
-    },
-    {
-      "term": "Tai Chi"
-    },
-    {
-      "term": "Walking",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
-    },
-    {
-      "term": "cognitive function"
-    },
-    {
-      "term": "older adults"
-    }
-  ],
-  "source_hash": "9915845794d900f6850f4943ade4b1b1cfc44ed61811a323b626751de9519d02"
+  "source_hash": "b762c665aed58f7c4436978c5ac3bf9eeb3a0264f2c9a656e337b569f6d3831b"
 }
