@@ -1,1 +1,7 @@
-1.0.0 2026-11-27 Initial BIDS conversion from Mendeley wrmdw82nzr (.xlsx to SNIRF).
+1.0.1 2026-12-02
+  - Pinned bare DOI 10.17632/wrmdw82nzr.1 in dataset_description.json SourceDatasets.
+  - Rewrote README into standard factual BIDS format with matching H1, overview, contents, conversion, known limitations (preserving all upstream source notes), and verified ethics.
+  - Reformatted CHANGES into standard BIDS multi-line format and bumped Version to 1.0.1 (was 1.0.0).
+
+1.0.0 2026-11-27
+  - Initial BIDS conversion from Mendeley wrmdw82nzr (.xlsx to SNIRF).
