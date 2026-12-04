@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS data: FNIRS BIDS Dataset",
+  "title": "fNIRS data",
   "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from six older adults performing the Word-Color Stroop Test at baseline and after rest control, Tai Chi, and brisk walking interventions. The dataset contains 24 continuous recordings of oxygenated and deoxygenated hemoglobin signals across 24 channels, converted to BIDS-NIRS SNIRF format from the original Mendeley Data release.",
   "methods_description": "Recordings were acquired with an Artinis Medical Systems Brite 24 (10 sources, 8 detectors, 24 channels) at 50 Hz during roughly 6-minute Word-Color Stroop Test sessions. Original Excel hemoglobin concentration files were converted to SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",

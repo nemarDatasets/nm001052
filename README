@@ -1,4 +1,4 @@
-# fNIRS data: FNIRS BIDS Dataset
+# fNIRS data
 
 ## What this dataset is
 
@@ -43,3 +43,8 @@ Liping Qi. "fNIRS data". Mendeley Data, https://data.mendeley.com/datasets/wrmdw
 ## At a glance
 
 - 6 participant(s); 24 SNIRF recording(s); 48 channels (24 HbO2 + 24 HHb; 10 sources, 8 detectors); device (sidecar): Artinis Medical Systems Brite 24; sampling 50.0 Hz; 2.412 h total; task(s): baseline, briskwalking, control, taichi (conversion is signal-identical; details in Conversion above).
+
+## Licence and ethics status (2026-12-04)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: They all gave their informed consent in writing. Ethical approval for the study was obtained from the University Ethics Committee. The study conformed to the ethical requirements of the latest version of the Helsinki Declaration. (elsevier_xml:10.1016/j.physbeh.2023.114390).

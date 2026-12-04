@@ -1,3 +1,7 @@
+1.0.2 2026-12-04
+  - added conditional licence and ethics status section.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-02
   - Pinned bare DOI 10.17632/wrmdw82nzr.1 in dataset_description.json SourceDatasets.
   - Rewrote README into standard factual BIDS format with matching H1, overview, contents, conversion, known limitations (preserving all upstream source notes), and verified ethics.

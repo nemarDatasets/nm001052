@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS data: FNIRS BIDS Dataset",
+  "Name": "fNIRS data",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -12,7 +12,7 @@
       "DOI": "10.17632/wrmdw82nzr.1"
     }
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "EthicsApprovals": [
     "They all gave their informed consent in writing. Ethical approval for the study was obtained from the University Ethics Committee. The study conformed to the ethical requirements of the latest version of the Helsinki Declaration. (elsevier_xml:10.1016/j.physbeh.2023.114390)"
   ],
