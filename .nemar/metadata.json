@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS data",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from six older adults performing the Word-Color Stroop Test at baseline and after rest control, Tai Chi, and brisk walking interventions. The dataset contains 24 continuous recordings of oxygenated and deoxygenated hemoglobin signals across 24 channels, converted to BIDS-NIRS SNIRF format from the original Mendeley Data release.",
-  "methods_description": "Recordings were acquired with an Artinis Medical Systems Brite 24 (10 sources, 8 detectors, 24 channels) at 50 Hz during roughly 6-minute Word-Color Stroop Test sessions. Original Excel hemoglobin concentration files were converted to SNIRF without filtering, resampling, or rescaling.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings of oxygenated and deoxygenated hemoglobin from six older adults performing the Word-Color Stroop Test. Recordings were taken at baseline and after rest control, Tai Chi, and brisk walking interventions, using a 24-channel Artinis Brite 24 system sampled at 50 Hz. The data were converted from the Mendeley Data release into BIDS-NIRS SNIRF format.",
+  "methods_description": "Continuous-wave fNIRS was recorded over the prefrontal cortex with an Artinis Medical Systems Brite 24 (10 sources, 8 detectors, 24 channels) at 50 Hz during ~6-minute Word-Color Stroop Test sessions. Sessions were run at baseline and after rest control, Tai Chi, and brisk walking. The original Excel HbO2/HHb signals were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,16 +16,20 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "Tai Chi"
     },
     {
-      "term": "brisk walking"
+      "term": "Walking",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
     },
     {
       "term": "Stroop test"
-    },
-    {
-      "term": "cognitive function"
     },
     {
       "term": "older adults"
@@ -70,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "b762c665aed58f7c4436978c5ac3bf9eeb3a0264f2c9a656e337b569f6d3831b"
+  "source_hash": "3234add597f4220cfddfa759610c08a8f6634c48e630c5b1879e1c84d6b246f2"
 }
