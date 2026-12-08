@@ -6,6 +6,21 @@
   "methods_description": "Recordings were made with an Artinis Medical Systems Brite 24 device (10 sources, 8 detectors, 24 channels) at 50 Hz during roughly 6-minute Word-Color Stroop Test sessions. The original Excel hemoglobin concentration files were converted to SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "166.0 MB (25 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "3234add597f4220cfddfa759610c08a8f6634c48e630c5b1879e1c84d6b246f2",
   "authors": {
     "Liping Qi": {
       "orcid": "0000-0002-3109-2353"
@@ -55,20 +70,5 @@
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "fNIRS Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "sizes": [
-    "166 MB (25 files)"
-  ],
-  "formats": [
-    ".json",
-    ".snirf",
-    ".tsv",
-    ".yml"
-  ],
-  "source_hash": "3234add597f4220cfddfa759610c08a8f6634c48e630c5b1879e1c84d6b246f2"
+  ]
 }
