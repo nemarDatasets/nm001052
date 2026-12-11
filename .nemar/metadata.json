@@ -2,25 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Stroop-task fNIRS in a Tai Chi and brisk walking study",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from six older adults performing the Word-Color Stroop Test at baseline and after rest control, Tai Chi, and brisk walking interventions. Each recording has 24 channels of oxygenated and deoxygenated hemoglobin signals sampled at 50 Hz over sessions of about 6 minutes. The data were converted from the original Mendeley Data Excel files into BIDS-NIRS SNIRF format.",
-  "methods_description": "Recordings were made with an Artinis Medical Systems Brite 24 device (10 sources, 8 detectors, 24 channels) at 50 Hz during roughly 6-minute Word-Color Stroop Test sessions. The original Excel hemoglobin concentration files were converted to SNIRF without filtering, resampling, or rescaling.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from six older adults performing the Word-Color Stroop Test at baseline and after rest control, Tai Chi, and brisk walking interventions. Each of the 24 continuous recordings contains 24 channels of oxygenated and deoxygenated hemoglobin signals sampled at 50 Hz over roughly six minutes. The data are a BIDS-NIRS (SNIRF) conversion of a Mendeley Data deposit that accompanies a study of exercise effects on cognitive function.",
+  "methods_description": "Prefrontal hemoglobin concentration changes (HbO2 and HHb) were recorded with an Artinis Medical Systems Brite 24 system (10 sources, 8 detectors, 24 channels) at 50 Hz during a ~6-minute Word-Color Stroop Test. Each participant was recorded at baseline and after rest control, Tai Chi, and brisk walking. The source Excel files were converted to SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "fNIRS Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "sizes": [
-    "166.0 MB (25 files)"
-  ],
-  "formats": [
-    ".json",
-    ".snirf",
-    ".tsv",
-    ".yml"
-  ],
-  "source_hash": "3234add597f4220cfddfa759610c08a8f6634c48e630c5b1879e1c84d6b246f2",
   "authors": {
     "Liping Qi": {
       "orcid": "0000-0002-3109-2353"
@@ -31,13 +16,18 @@
       "term": "fNIRS"
     },
     {
-      "term": "Tai Chi"
-    },
-    {
-      "term": "brisk walking"
-    },
-    {
       "term": "Stroop test"
+    },
+    {
+      "term": "Tai Ji",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D026302"
+    },
+    {
+      "term": "Walking",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
     },
     {
       "term": "older adults"
@@ -70,5 +60,20 @@
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
-  ]
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "166 MB (25 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "481ce147224922c04a0d3de0fa4702a23e119dc95e604ff4c47f76b6b53e37d8"
 }
