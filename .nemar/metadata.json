@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS data",
+  "title": "Stroop-task fNIRS in a Tai Chi and brisk walking study",
   "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from six older adults performing the Word-Color Stroop Test at baseline and after rest control, Tai Chi, and brisk walking interventions. Each recording has 24 channels of oxygenated and deoxygenated hemoglobin signals sampled at 50 Hz over sessions of about 6 minutes. The data were converted from the original Mendeley Data Excel files into BIDS-NIRS SNIRF format.",
   "methods_description": "Recordings were made with an Artinis Medical Systems Brite 24 device (10 sources, 8 detectors, 24 channels) at 50 Hz during roughly 6-minute Word-Color Stroop Test sessions. The original Excel hemoglobin concentration files were converted to SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",

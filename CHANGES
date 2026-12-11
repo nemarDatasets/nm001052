@@ -1,3 +1,7 @@
+1.0.3 2026-12-11
+  - Metadata-only revision answering NEMAR reviews UID 223529, UID 223238 and UID 220749: replaced generic 10-character Name 'fNIRS data' with descriptive title 'Stroop-task fNIRS in a Tai Chi and brisk walking study' across dataset_description.json, README heading and .nemar/metadata.json, describing all 24 Word-Color Stroop Test fNIRS recordings deposited from the Mendeley Data release.
+  - Pinned Version '1' alongside DOI 10.17632/wrmdw82nzr.1 in SourceDatasets, retained creator Liping Qi, CC-BY-4.0 attribution and the original Mendeley record title 'fNIRS data' in README and HowToAcknowledge, and added .gitattributes keeping JSON, TSV, HTML and Markdown/text metadata files in regular Git. No SNIRF recordings changed.
+
 1.0.2 2026-12-04
   - added conditional licence and ethics status section.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).

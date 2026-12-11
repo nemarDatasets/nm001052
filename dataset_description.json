@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS data",
+  "Name": "Stroop-task fNIRS in a Tai Chi and brisk walking study",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -8,17 +8,18 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://doi.org/10.17632/wrmdw82nzr.1",
-      "DOI": "10.17632/wrmdw82nzr.1"
+      "DOI": "10.17632/wrmdw82nzr.1",
+      "URL": "https://data.mendeley.com/datasets/wrmdw82nzr/1",
+      "Version": "1"
     }
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "EthicsApprovals": [
-    "They all gave their informed consent in writing. Ethical approval for the study was obtained from the University Ethics Committee. The study conformed to the ethical requirements of the latest version of the Helsinki Declaration. (elsevier_xml:10.1016/j.physbeh.2023.114390)"
+    "They all gave their informed consent in writing. Ethical approval for the study was obtained from the University Ethics Committee. The study conformed to the ethical requirements of the latest version of the Helsinki Declaration."
   ],
   "ReferencesAndLinks": [
     "https://data.mendeley.com/datasets/wrmdw82nzr/1",
     "https://doi.org/10.1016/j.physbeh.2023.114390"
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite Liping Qi (2019). \"fNIRS data\" (upstream Mendeley Data record title, Version 1), https://doi.org/10.17632/wrmdw82nzr.1 (https://data.mendeley.com/datasets/wrmdw82nzr/1, CC-BY-4.0), and Qi et al. (2024), Physiology & Behavior, https://doi.org/10.1016/j.physbeh.2023.114390."
 }
