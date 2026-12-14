@@ -21,5 +21,6 @@
     "https://data.mendeley.com/datasets/wrmdw82nzr/1",
     "https://doi.org/10.1016/j.physbeh.2023.114390"
   ],
-  "HowToAcknowledge": "Please cite Liping Qi (2019). \"fNIRS data\" (upstream Mendeley Data record title, Version 1), https://doi.org/10.17632/wrmdw82nzr.1 (https://data.mendeley.com/datasets/wrmdw82nzr/1, CC-BY-4.0), and Qi et al. (2024), Physiology & Behavior, https://doi.org/10.1016/j.physbeh.2023.114390."
+  "HowToAcknowledge": "Please cite Liping Qi (2019). \"fNIRS data\" (upstream Mendeley Data record title, Version 1), https://doi.org/10.17632/wrmdw82nzr.1 (https://data.mendeley.com/datasets/wrmdw82nzr/1, CC-BY-4.0), and Qi et al. (2024), Physiology & Behavior, https://doi.org/10.1016/j.physbeh.2023.114390.",
+  "DatasetDOI": "10.82901/nemar.nm001052"
 }
