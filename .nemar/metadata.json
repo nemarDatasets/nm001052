@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Stroop-task fNIRS in a Tai Chi and brisk walking study",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from six older adults performing the Word-Color Stroop Test at baseline and after rest control, Tai Chi, and brisk walking interventions. Each of the 24 continuous recordings contains 24 channels of oxygenated and deoxygenated hemoglobin signals sampled at 50 Hz over roughly six minutes. The data are a BIDS-NIRS (SNIRF) conversion of a Mendeley Data deposit that accompanies a study of exercise effects on cognitive function.",
-  "methods_description": "Prefrontal hemoglobin concentration changes (HbO2 and HHb) were recorded with an Artinis Medical Systems Brite 24 system (10 sources, 8 detectors, 24 channels) at 50 Hz during a ~6-minute Word-Color Stroop Test. Each participant was recorded at baseline and after rest control, Tai Chi, and brisk walking. The source Excel files were converted to SNIRF without filtering, resampling, or rescaling.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from six older adults performing the Word-Color Stroop Test at baseline and after rest control, Tai Chi, and brisk walking interventions. Data comprise 24 continuous SNIRF recordings of oxygenated and deoxygenated hemoglobin signals across 24 channels, converted from a Mendeley Data deposit into BIDS-NIRS format. The dataset supports study of acute exercise effects on cognitive function in older adults.",
+  "methods_description": "Recordings were acquired with an Artinis Medical Systems Brite 24 (10 sources, 8 detectors, 24 channels) at 50 Hz during approximately 6-minute Word-Color Stroop Test sessions. Original Excel hemoglobin concentration (HbO2, HHb) files were converted to SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,13 +30,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
     },
     {
+      "term": "cognitive function"
+    },
+    {
       "term": "older adults"
     },
     {
       "term": "prefrontal cortex"
-    },
-    {
-      "term": "cognitive function"
     }
   ],
   "related_identifiers": [
@@ -71,9 +71,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "481ce147224922c04a0d3de0fa4702a23e119dc95e604ff4c47f76b6b53e37d8"
+  "source_hash": "fcb9f211a5fd2946b741b9e69acc975a88e622277960c1f7317c0b0e2a10debe"
 }
